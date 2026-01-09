@@ -1,0 +1,8 @@
+{
+  "name": "MAQUINA MEGAPRESS MD",
+  "description": "Plataforma de transmisión en vivo y contenido exclusivo. Música, Freestyle (Liga Bellator), Deportes Extremos y Noticias Globales con IA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
